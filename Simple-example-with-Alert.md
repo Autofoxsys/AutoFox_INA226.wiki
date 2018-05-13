@@ -21,4 +21,4 @@ Once we've detected that the alert was triggered we can query what triggered it 
 
 That's the essentials of what's going on, more explanation in the code itself.
 
-
+![](https://github.com/Autofoxsys/AutoFox_INA226/blob/master/examples/INA226_SingleSensorWithAlert/SimpleCircuitWithAlert.png?raw=true)
