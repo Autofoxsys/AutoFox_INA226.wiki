@@ -3,7 +3,7 @@
 ## About the INA226
 
 The INA226 is a great little chip for measuring **voltage** (at a point) and also **current** flowing through a circuit.  It also calculates the **power** (Watts) for you.
-It can be easily integrated into your electronics project in the form of a small breakout module.
+It can be easily integrated into your electronics project in the form of a small breakout module. [The spec from TI is here.](http://www.ti.com/lit/ds/symlink/ina226.pdf)
 
 ![](https://github.com/Autofoxsys/AutoFox_INA226/blob/master/docs/images/ina226.PNG)
 
