@@ -18,7 +18,7 @@ You may have noticed the ALE pin on the INA226.  This feature allows you to conf
 ## Connecting the INA226
 ![](https://github.com/Autofoxsys/AutoFox_INA226/blob/master/docs/images/INA226-overview.PNG)
 
-To use the INA226 you will need a micro-controller that supports I2C.  You can power the INA with a 3.3V or 5.0V supply. Your should connect the ground of your load (e.g. circuit, lamp, motor, etc.) to the ground of the INA226 such that they share a common ground.  In the diagram above I've connected the VBUS pin to the V- pin to measure the voltage being delivered to the load (rather than the slightly higher voltage being produced by the source).
+To use the INA226 you will need a micro-controller that supports I2C.  You can power the INA with a 3.3V or 5.0V supply. Your should connect the ground of your load (e.g. circuit, lamp, motor, etc.) to the ground of the INA226 such that they share a common ground.  In the diagram above I've connected the VBS (VBUS) pin to the IN- (V-) pin to measure the voltage being delivered to the load (rather than the slightly higher voltage being produced by the source).
 
 ***
 ![](https://github.com/Autofoxsys/AutoFox_INA226/blob/master/docs/images/inserting_ina226.PNG)
